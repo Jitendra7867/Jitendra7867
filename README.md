@@ -29,4 +29,4 @@ I build learning tools and ML applications, from a video-transcript RAG assistan
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/jitendra-swami78/) | [LeetCode](https://leetcode.com/u/jitendraswami0000/) | [GitHub](https://github.com/Jitendra7867) | [Email](mailto:jitendra25042006@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/jitendra-swami78/) | [LeetCode](https://leetcode.com/u/jitendraswami0000/) | [GitHub](https://github.com/Jitendra7867) | [Email](mailto:jitendra25042006@gmail.com) | [Portfolio](https://jitendra-portfolio-sigma.vercel.app/)
