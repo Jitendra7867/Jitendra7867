@@ -1,79 +1,21 @@
-<!-- 🔥 TOP BANNER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=220&section=header&text=Jitendra%20Swami&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20CSE%20Student&descAlignY=55&descAlign=50"/>
-</p>
+# Hi, I'm Jitendra Swami
 
-<h1 align="center">Hi 👋, I'm Jitendra Swami</h1>
-<h3 align="center">🚀 Software Developer | CSE (Data Science) Student</h3>
+**CSE (Data Science) student | Software development, AI/ML and DSA**
 
----
+I enjoy building software and exploring machine learning, while strengthening my problem-solving skills through data structures and algorithms.
 
-## 🧑‍💻 About Me
+## Featured projects
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00d2ff&center=true&vCenter=true&lines=Java+%7C+C%2B%2B+%7C+Python+Developer;DSA+Enthusiast;AI+%26+Machine+Learning+Learner;Building+Real+World+Projects" />
-</p>
+- [Video Transcript RAG System](https://github.com/Jitendra7867/RAG-Based-System) — a retrieval-augmented teaching assistant built around video transcripts.
+- [DSA Portal](https://github.com/Jitendra7867/DSA-Portal) — a React and Vite application for visualizing data structures and algorithms. [Live demo](https://dsa-portal-xi.vercel.app)
+## Skills and interests
 
-- 🎓 B.Tech CSE (Data Science) student  
-- 💻 Skilled in Java, C++, Python  
-- 📚 Strong in Data Structures & Algorithms  
-- 🤖 Interested in AI & Machine Learning  
-- 🚀 Building real-world projects  
+**Languages:** Java, C++, Python, SQL
 
----
-## 🛠️ Tech Stack
+**Tools and libraries:** React, HTML, CSS, Git, NumPy, pandas, Matplotlib, Seaborn
 
-<p align="center">
+**Interests:** data structures and algorithms, object-oriented programming, AI and machine learning
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,react,mysql,git,linux" />
+## Connect
 
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-DSA-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Object%20Oriented%20Programming-OOP-orange?style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-  <img src="https://img.shields.io/badge/Matplotlib-orange?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-blue?style=for-the-badge"/>
-</p>
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Jitendra7867&show_icons=true&theme=tokyonight" height="180"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Jitendra7867&theme=tokyonight" height="180"/>
-
-
-## 🔥 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jitendra7867&theme=tokyo-night" />
-</p>
-
-## 📫 Connect With Me
-
-<p align="center">
-
-<a href="mailto:jitendra25042006@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Jitendra7867">
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="#">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-</p>
-
-<!-- 🔥 FOOTER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=150&section=footer"/>
-</p>
+[LinkedIn](https://www.linkedin.com/in/jitendra-swami78/) | [LeetCode](https://leetcode.com/u/jitendraswami/)
