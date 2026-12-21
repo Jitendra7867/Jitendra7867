@@ -12,6 +12,7 @@ I build learning tools and ML applications, from a video-transcript RAG assistan
 
 ## Featured projects
 
+- [Portfolio](https://github.com/Jitendra7867/Jitendra_portfolio) — a personal website built with HTML, CSS and JavaScript. [Live site](https://jitendra-portfolio-sigma.vercel.app/)
 - [Video Transcript RAG System](https://github.com/Jitendra7867/RAG-Based-System) — a retrieval-augmented teaching assistant built around video transcripts.
 - [DSA Portal](https://github.com/Jitendra7867/DSA-Portal) — a React and Vite application for visualizing data structures and algorithms. [Live demo](https://dsa-portal-xi.vercel.app)
 - [Movie Recommender](https://github.com/Jitendra7867/Movie_Rec) — a Streamlit interface with a FastAPI backend and TF-IDF data.
